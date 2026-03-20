@@ -1,0 +1,30 @@
+{
+    "kaviya": [
+        {
+            "food": "fruits ",
+            "sleep": 8,
+            "mood": "Good",
+            "stress": "Low"
+        }
+    ],
+    "abc@gmail.com": [
+        {
+            "food": "fruits",
+            "sleep": 8,
+            "mood": "Good",
+            "stress": "Low"
+        },
+        {
+            "food": "burger",
+            "sleep": 4,
+            "mood": "Low",
+            "stress": "High"
+        },
+        {
+            "food": "chicken",
+            "sleep": 5,
+            "mood": "Okay",
+            "stress": "Medium"
+        }
+    ]
+}
